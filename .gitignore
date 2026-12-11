@@ -5,6 +5,11 @@ node_modules/
 !.vscode/extensions.json
 .idea/
 coverage/
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
 # experiment exports
 results/*.csv
 results/*.json

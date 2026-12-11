@@ -1,0 +1,23 @@
+[project]
+name = "tcp-congestion-control"
+version = "1.0.0"
+description = "Discrete-event simulator for TCP congestion-control variants"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+test = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+pythonVersion = "3.14"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
