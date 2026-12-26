@@ -1,0 +1,7 @@
+bandwidth_mbps: 10
+propagation_delay_ms: 50
+queue_size_packets: 30
+packet_loss_rate: 0.01
+num_flows: 2
+duration: 20.0
+seed: 123
